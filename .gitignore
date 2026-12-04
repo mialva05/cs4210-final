@@ -1,0 +1,11 @@
+# Data (not redistributable) and anything the code regenerates
+/ml-1m
+/out
+/out_quick
+/artifacts
+
+# Python / OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/

@@ -1,0 +1,3 @@
+# Only needed for the optional plot-text upgrade (fetch_plots.py, embed_text.py sbert)
+requests
+sentence-transformers
